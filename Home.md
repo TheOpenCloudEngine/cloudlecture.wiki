@@ -4,4 +4,5 @@
 
 ### MSA Patterns
 
+1. [[Event Sourcing | Event Sourcing]]
 1. [[CQRS | CQRS]]
