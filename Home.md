@@ -4,4 +4,4 @@
 
 ### MSA Patterns
 
-1. [CQRS | CQRS]
+1. [[CQRS | CQRS]]
